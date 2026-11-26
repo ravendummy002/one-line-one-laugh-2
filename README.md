@@ -12,7 +12,7 @@ One line, one laugh: I asked the Wi-Fi for the password. It said "incorrect". I 
 node main.ts
 ```
 
-Writes the line to `/output/entry.txt` (87 characters, one line, deterministic).
+Writes the line to `/output/entry.txt` (90 characters, one line, deterministic).
 
 ---
 
